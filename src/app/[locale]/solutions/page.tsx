@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server';
@@ -10,7 +11,7 @@ import type { Locale } from '@/i18n';
 
 export async function generateMetadata({ params: { locale } }: { params: { locale: string } }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'meta' });
-  return { title: t('solutions'), description: t('solutionsDesc'), alternates: { canonical: `/${locale}/solutions`, languages: { en: '/en/solutions', fr: '/fr/solutions' } } };
+  return pageMeta({ locale, path: '/solutions', title: t('solutionsSeo'), description: t('solutionsDesc') });
 }
 
 export default function SolutionsPage({ params: { locale } }: { params: { locale: string } }) {
