@@ -3,7 +3,7 @@
     "titleDefault": "NATAIS | Software, applications and websites in Ontario",
     "descDefault": "North American Technologies and AI Solutions Inc. is a federally incorporated Canadian company based in Oshawa. We build and maintain software, applications and websites, and we train the teams who use them.",
     "work": "Our work",
-    "workDesc": "Two products in production, CarpoolWork and Franchir, and sites delivered for clients.",
+    "workDesc": "Two products, CarpoolWork and Franchir, and sites delivered for clients.",
     "services": "Services",
     "servicesDesc": "Custom websites, application development, digital platforms, and help with automation and AI, across Ontario.",
     "blog": "Blog",
@@ -45,7 +45,7 @@
   },
   "home": {
     "shippedEyebrow": "What we have shipped",
-    "shippedTitle": "Two products in production that you can open now.",
+    "shippedTitle": "Two products that you can open now.",
     "shippedLede": "NATAIS is a young company and our list of client engagements is still short. Most of what you see here is software we designed, built and put online ourselves. You can try it before you write to us.",
     "blogTitle": "Technology in Canada and Africa, with sources.",
     "ctaTitle": "Something to build?",
@@ -53,15 +53,15 @@
     "ctaButton": "Start a conversation"
   },
   "products": {
-    "live": "In production",
+    "live": "Online",
     "founder": "Founder's project",
-    "since": "In production since",
+    "since": "Online since",
     "bilingual": "Bilingual",
     "language": "Language of service",
     "carpoolwork": "Carpooling between home and work, organised and paid for by the employer.",
     "franchir": "Preparation for the language tests required in Canadian immigration, TCF Canada and TEF.",
-    "pageTitleA": "Software in production, ",
-    "pageTitleGrad": "not slideware",
+    "pageTitleA": "Software ",
+    "pageTitleGrad": "you can try",
     "pageLede": "These products are online and open to anyone. The simplest thing is to go and look at them.",
     "tests": "Tests covered"
   },
@@ -74,13 +74,13 @@
     "s1Proof": "Examples: carpoolwork.ca and this site, both bilingual, which we built and maintain.",
     "s2Title": "Application development",
     "s2Body": "Complete products with accounts and authentication, a database, business logic, dashboards, PDF reports and transactional email.",
-    "s2Proof": "Examples: CarpoolWork and Franchir, both in production, with accounts, database, billing and email.",
+    "s2Proof": "Examples: CarpoolWork and Franchir, with accounts, database, billing and email.",
     "s3Title": "Advisory, automation and AI for businesses",
     "s3Body": "We begin by looking at your operations. You receive a costed diagnosis showing what is worth automating and what is not. We then set up the automations and AI tools you decide to keep, train your team and stay available until everything runs without us.",
     "s3Proof": "This offering is recent. We have not yet delivered a paid engagement, and the first ones are priced accordingly. We already use these methods on our own products: CarpoolWork, for example, sends its reports and reminders automatically.",
     "s4Title": "Digital platforms",
     "s4Body": "The platform your operations rely on: portals, directories, member or client areas, dashboards. We also look after the hosting, the database, user accounts and email, and you have someone to call when something breaks.",
-    "s4Proof": "Examples: CarpoolWork and Franchir both run on this same infrastructure, in production, around the clock.",
+    "s4Proof": "Examples: CarpoolWork and Franchir both run on this same infrastructure.",
     "howTitle": "How we work",
     "howBody": "We work to a fixed scope, from a written estimate, and you own the code. If we think your budget would be better spent elsewhere, we tell you before you sign.",
     "howButton": "Request an estimate"
@@ -197,7 +197,7 @@
     "w8": "Vercel",
     "w9": "Sourced research",
     "w10": "Federally incorporated (CBCA)",
-    "w11": "Products in production"
+    "w11": "Products online"
   },
   "clientWork": {
     "eyebrow": "For our clients",
