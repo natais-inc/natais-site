@@ -250,7 +250,7 @@ form.contact .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .nextsteps a{color:var(--teal)}
 
 .menubtn{display:none;margin-left:auto;align-items:center;gap:.45rem;font-family:var(--display);font-weight:700;font-size:.9rem;color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:999px;padding:.5rem .9rem;cursor:pointer}
-@media(max-width:960px){
+@media(max-width:1140px){
   .menubtn{display:inline-flex}
   .topbar{flex-wrap:wrap}
   nav.main{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;flex-wrap:nowrap;margin-left:0;gap:0;padding:.2rem 0 .9rem}
@@ -262,3 +262,6 @@ form.contact .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
   nav.main .langtoggle a{font-size:.85rem;padding:.5rem .95rem;border-bottom:0;border-radius:0}
 }
 @media(max-width:420px){.brand .sub{display:none}}
+
+/* Le décor du haut de page dépasse légèrement : on le rogne pour éviter un zoom arrière sur téléphone. */
+html{overflow-x:clip}
