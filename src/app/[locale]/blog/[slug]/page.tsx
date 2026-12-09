@@ -22,7 +22,9 @@ export async function generateMetadata({ params }: { params: { locale: string; s
       canonical: `/${l}/blog/${post.slug}`,
       languages: { en: `/en/blog/${post.slug}`, fr: `/fr/blog/${post.slug}` },
     },
-    openGraph: { type: 'article', title: post.title[l], description: post.excerpt[l], publishedTime: post.date },
+    openGraph: { type: 'article', title: post.title[l], description: post.excerpt[l], publishedTime: post.date, images: [`/${l}/opengraph-image`] },
+    // Un article annoncé mais pas encore écrit ne doit pas être indexé.
+    robots: post.status === 'published' ? undefined : { index: false, follow: true },
   };
 }
 
@@ -80,7 +82,7 @@ export default async function ArticlePage({ params }: { params: { locale: string
       ) : (
         <>
           <p className="lede">{post.excerpt[l]}</p>
-          <div className="warn">{t('notWritten')} — {t('scheduledFor')} {formatDate(post.date, l)}.</div>
+          <div className="warn">{t('notWritten')} {t('scheduledFor')} {formatDate(post.date, l)}.</div>
         </>
       )}
 

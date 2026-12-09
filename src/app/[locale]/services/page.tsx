@@ -3,6 +3,9 @@ import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server';
 import Reveal from '@/components/Reveal';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumbLd, ORG_ID } from '@/content/structured';
+import type { Locale } from '@/i18n';
 
 export async function generateMetadata({ params: { locale } }: { params: { locale: string } }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'meta' });
@@ -22,6 +25,16 @@ export default function ServicesPage({ params: { locale } }: { params: { locale:
   const nav = useTranslations('nav');
   return (
     <>
+      <JsonLd data={{
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        itemListElement: CARDS.map((c, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          item: { '@type': 'Service', name: t(`${c.k}Title`), description: t(`${c.k}Body`), provider: { '@id': ORG_ID }, areaServed: 'Ontario, Canada' },
+        })),
+      }} />
+      <JsonLd data={breadcrumbLd(locale as Locale, [[nav('home'), ''], [nav('services'), '/services']])} />
       <div>
         <span className="eyebrow">{nav('services')}</span>
         <h1 style={{ margin: '.6rem 0' }}>{t('titleA')}<span className="grad">{t('titleGrad')}</span>.</h1>

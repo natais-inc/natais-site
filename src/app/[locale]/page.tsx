@@ -8,12 +8,14 @@ import Reveal from '@/components/Reveal';
 import ProductCards from '@/components/ProductCards';
 import EcoSection from '@/components/EcoSection';
 import PostCard from '@/components/PostCard';
+import SegmentGrid from '@/components/SegmentGrid';
 import { allPostsSorted } from '@/content/posts';
 
 export default function HomePage({ params: { locale } }: { params: { locale: string } }) {
   unstable_setRequestLocale(locale);
   const t = useTranslations('hero');
   const h = useTranslations('home');
+  const sol = useTranslations('solutions');
   const posts = allPostsSorted().slice(0, 3);
 
   return (
@@ -25,6 +27,7 @@ export default function HomePage({ params: { locale } }: { params: { locale: str
         <div className="hero-copy stag">
           <span className="eyebrow">{t('eyebrow')}</span>
           <h1>{t('titleA')}<span className="grad">{t('titleGrad')}</span>{t('titleB')}</h1>
+          <p className="hero-sub">{t('subtitle')}</p>
           <p className="lede">{t('lede')}</p>
           <div className="paths">
             <Link className="path employers" href={`/${locale}/work`}>
@@ -53,6 +56,13 @@ export default function HomePage({ params: { locale } }: { params: { locale: str
       </Reveal>
 
       <Reveal><ProductCards /></Reveal>
+
+      <Reveal>
+        <span className="eyebrow">{sol('homeEyebrow')}</span>
+        <h2 style={{ margin: '.7rem 0' }}>{sol('homeTitle')}</h2>
+      </Reveal>
+
+      <Reveal><SegmentGrid /></Reveal>
 
       <Reveal><EcoSection /></Reveal>
 

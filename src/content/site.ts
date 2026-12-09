@@ -53,3 +53,33 @@ export const products: {
     ],
   },
 ];
+
+// Travaux livrés à des clients. NATAIS en est le prestataire, pas le propriétaire.
+export const clientWork: {
+  slug: string;
+  colour: string;
+  client: string;
+  clientLinks: { label: string; url: string }[];
+  metrics: { n: string; nEn?: string; key: string }[];
+  links: { key: string; url: string; label: string }[];
+}[] = [
+  {
+    slug: 'annuaires',
+    colour: 'var(--gold)',
+    client: 'Genis Agency SARL',
+    clientLinks: [
+      { label: 'Instagram', url: 'https://www.instagram.com/genisagency/' },
+    ],
+    metrics: [
+      { n: '4', key: 'sites' },
+      { n: '2 206', nEn: '2,206', key: 'primary' },
+      { n: '3 200+', nEn: '3,200+', key: 'secondary' },
+    ],
+    links: [
+      { key: 'linkPrimary', url: 'https://www.ecoles-primaires-cameroun.com', label: 'ecoles-primaires-cameroun.com' },
+      { key: 'linkSecondary', url: 'https://www.lycees-et-colleges-cameroun.com', label: 'lycees-et-colleges-cameroun.com' },
+      { key: 'linkTraining', url: 'https://www.centres-formation-cameroun.com', label: 'centres-formation-cameroun.com' },
+      { key: 'linkDaycare', url: 'https://www.creches-garderies-cameroun.com', label: 'creches-garderies-cameroun.com' },
+    ],
+  },
+];
