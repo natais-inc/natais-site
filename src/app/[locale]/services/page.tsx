@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server';
@@ -9,7 +10,7 @@ import type { Locale } from '@/i18n';
 
 export async function generateMetadata({ params: { locale } }: { params: { locale: string } }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'meta' });
-  return { title: t('services'), description: t('servicesDesc'), alternates: { canonical: `/${locale}/services`, languages: { en: '/en/services', fr: '/fr/services' } } };
+  return pageMeta({ locale, path: '/services', title: t('servicesSeo'), description: t('servicesDesc') });
 }
 
 const CARDS = [
