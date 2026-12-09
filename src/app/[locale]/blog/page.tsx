@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import { useTranslations } from 'next-intl';
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server';
 import PostCard from '@/components/PostCard';
@@ -9,7 +10,7 @@ import { breadcrumbLd } from '@/content/structured';
 
 export async function generateMetadata({ params: { locale } }: { params: { locale: string } }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'meta' });
-  return { title: t('blog'), description: t('blogDesc'), alternates: { canonical: `/${locale}/blog`, languages: { en: '/en/blog', fr: '/fr/blog' } } };
+  return pageMeta({ locale, path: '/blog', title: t('blogSeo'), description: t('blogDesc') });
 }
 
 export default function BlogPage({ params: { locale } }: { params: { locale: string } }) {
