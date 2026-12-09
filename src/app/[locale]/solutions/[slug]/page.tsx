@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server';
@@ -17,17 +18,14 @@ export async function generateMetadata({ params }: { params: { locale: string; s
   const l = params.locale as Locale;
   const seg = getSegment(l, params.slug);
   if (!seg) return {};
-  const path = `/${l}/solutions/${seg.slug[l]}`;
-  return {
+  return pageMeta({
+    locale: l,
+    path: { fr: `/solutions/${seg.slug.fr}`, en: `/solutions/${seg.slug.en}` },
     title: seg.metaTitle[l],
     description: seg.metaDesc[l],
-    alternates: {
-      canonical: path,
-      languages: { en: `/en/solutions/${seg.slug.en}`, fr: `/fr/solutions/${seg.slug.fr}` },
-    },
-    openGraph: { type: 'website', title: seg.metaTitle[l], description: seg.metaDesc[l], url: path, siteName: 'NATAIS', locale: l === 'fr' ? 'fr_CA' : 'en_CA', images: [`/${l}/opengraph-image`] },
-    twitter: { card: 'summary_large_image', title: seg.metaTitle[l], description: seg.metaDesc[l], images: [`/${l}/opengraph-image`] },
-  };
+    // Un titre qui porte déjà une marque (« | CarpoolWork ») ne reçoit pas le suffixe NATAIS.
+    absoluteTitle: seg.metaTitle[l].includes('|'),
+  });
 }
 
 export default async function SegmentPage({ params }: { params: { locale: string; slug: string } }) {
