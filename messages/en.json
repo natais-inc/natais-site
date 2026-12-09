@@ -1,7 +1,7 @@
 {
   "meta": {
     "titleDefault": "NATAIS | Software, applications and websites in Ontario",
-    "descDefault": "North American Technologies and AI Solutions Inc. is a federally incorporated Canadian company based in Oshawa. We build and maintain software, applications and websites, and we train the teams who use them.",
+    "descDefault": "NATAIS is a federally incorporated Canadian company in Oshawa. We build and maintain software, applications and websites across Ontario.",
     "work": "Our work",
     "workDesc": "Two products, CarpoolWork and Franchir, and sites delivered for clients.",
     "services": "Services",
@@ -14,7 +14,15 @@
     "contactDesc": "Write to the founder of NATAIS in Oshawa, Ontario. Service in English and French.",
     "privacy": "Privacy",
     "solutions": "Solutions by client type",
-    "solutionsDesc": "One page for each type of client: small business, a business that wants to automate, an Ontario francophone organization, an employer."
+    "solutionsDesc": "One page for each type of client: small business, a business that wants to automate, an Ontario francophone organization, an employer.",
+    "privacyDesc": "How NATAIS handles the personal information you send through its website and contact form.",
+    "workSeo": "Our work: CarpoolWork, Franchir and client websites",
+    "servicesSeo": "Websites, applications and AI: services in Ontario",
+    "blogSeo": "Blog: technology, AI and online visibility",
+    "aboutSeo": "About: a software company in Oshawa, Ontario",
+    "contactSeo": "Contact: web and software development in Oshawa",
+    "solutionsSeo": "Solutions: businesses, francophone groups, employers",
+    "privacySeo": "Privacy"
   },
   "nav": {
     "home": "Home",

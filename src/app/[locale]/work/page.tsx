@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import { useTranslations } from 'next-intl';
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server';
 import ProductCards from '@/components/ProductCards';
@@ -9,7 +10,7 @@ import type { Locale } from '@/i18n';
 
 export async function generateMetadata({ params: { locale } }: { params: { locale: string } }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'meta' });
-  return { title: t('work'), description: t('workDesc'), alternates: { canonical: `/${locale}/work`, languages: { en: '/en/work', fr: '/fr/work' } } };
+  return pageMeta({ locale, path: '/work', title: t('workSeo'), description: t('workDesc') });
 }
 
 export default function WorkPage({ params: { locale } }: { params: { locale: string } }) {

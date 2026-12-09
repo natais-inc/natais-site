@@ -39,11 +39,11 @@ export const segments: Segment[] = [
       en: "Small business: websites and apps",
     },
     metaTitle: {
-      fr: "Sites web et applications pour PME, Durham et Grand Toronto",
-      en: "Websites and apps for small business, Durham and the GTA",
+      fr: "Sites web et applications pour PME à Durham et Toronto",
+      en: "Websites and apps for small business in Durham, GTA",
     },
     metaDesc: {
-      fr: "Nous réalisons des sites bilingues et des applications sur mesure pour les PME d'Oshawa, de la région de Durham et du Grand Toronto. Vous recevez une estimation écrite et le code vous appartient.",
+      fr: "Sites bilingues et applications sur mesure pour les PME d'Oshawa, de Durham et du Grand Toronto. Vous recevez une estimation écrite et le code vous appartient.",
       en: "We build bilingual websites and custom applications for small businesses in Oshawa, Durham Region and the GTA. You get a written estimate and you own the code.",
     },
     eyebrow: { fr: "Pour les PME", en: "For small business" },
@@ -357,11 +357,11 @@ export const segments: Segment[] = [
     colour: "var(--indigo)",
     nav: { fr: "Organismes francophones", en: "Francophone organizations" },
     metaTitle: {
-      fr: "Sites et outils numériques pour les organismes francophones de l’Ontario",
-      en: "Websites and digital tools for Ontario’s francophone organizations",
+      fr: "Sites web pour organismes francophones de l’Ontario",
+      en: "Websites for Ontario’s francophone organizations",
     },
     metaDesc: {
-      fr: "Sites bilingues conçus d'abord en français, portails pour vos membres et outils numériques pour les organismes francophones de l'Ontario. Le service se fait en français, depuis Oshawa.",
+      fr: "Sites bilingues conçus d'abord en français, portails pour vos membres et outils numériques pour les organismes francophones de l'Ontario. Service en français.",
       en: "Bilingual websites designed in French first, member portals and digital tools for francophone organizations in Ontario. Service is in French, from Oshawa.",
     },
     eyebrow: {
@@ -518,8 +518,8 @@ export const segments: Segment[] = [
       en: "Commuter carpooling for employers | CarpoolWork",
     },
     metaDesc: {
-      fr: "CarpoolWork est notre plateforme de covoiturage entre le domicile et le travail. L'employeur l'organise et la paie, et elle est gratuite pour les employés. Région de Durham et est du Grand Toronto.",
-      en: "CarpoolWork is our carpooling platform for the trip between home and work. The employer organises and pays for it, and it is free for employees. Durham Region and the eastern GTA.",
+      fr: "CarpoolWork est notre plateforme de covoiturage domicile-travail. L'employeur l'organise et la paie, les employés l'utilisent gratuitement. Durham et est du Grand Toronto.",
+      en: "CarpoolWork is our commuter carpooling platform. The employer organises and pays for it, and employees use it free. Durham Region and the eastern GTA.",
     },
     eyebrow: { fr: "Pour les employeurs", en: "For employers" },
     h1: {

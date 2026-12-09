@@ -1,20 +1,28 @@
 {
   "meta": {
     "titleDefault": "NATAIS | Logiciels, applications et sites Web en Ontario",
-    "descDefault": "North American Technologies and AI Solutions Inc. est une corporation canadienne de régime fédéral établie à Oshawa. Nous bâtissons et maintenons des logiciels, des applications et des sites Web, et nous formons les équipes qui s'en servent.",
+    "descDefault": "NATAIS, corporation canadienne de régime fédéral établie à Oshawa, conçoit et maintient des logiciels, des applications et des sites Web partout en Ontario.",
     "work": "Nos réalisations",
     "workDesc": "Deux produits, CarpoolWork et Franchir, et des sites livrés à nos clients.",
     "services": "Services",
     "servicesDesc": "Sites web sur mesure, développement d'applications, plateformes numériques, accompagnement en automatisation et en IA, partout en Ontario.",
     "blog": "Blogue",
-    "blogDesc": "Des articles sur la technologie au Canada et en Afrique, sur l'IA et l'automatisation dans les petites organisations et sur la visibilité en ligne. Les sources sont citées.",
+    "blogDesc": "Des articles sur la technologie au Canada et en Afrique, sur l'IA et l'automatisation dans les petites organisations et sur la visibilité en ligne.",
     "about": "À propos",
     "aboutDesc": "Qui dirige NATAIS, nos numéros d'enregistrement au registre fédéral et notre position sur l'environnement.",
     "contact": "Contact",
     "contactDesc": "Écrivez au fondateur de NATAIS, à Oshawa en Ontario. Service en français et en anglais.",
     "privacy": "Confidentialité",
     "solutions": "Solutions par clientèle",
-    "solutionsDesc": "Une page pour chaque type de client : PME, entreprise qui veut automatiser, organisme francophone de l'Ontario, employeur."
+    "solutionsDesc": "Une page pour chaque type de client : PME, entreprise qui veut automatiser, organisme francophone de l'Ontario, employeur.",
+    "privacyDesc": "Comment NATAIS traite les renseignements personnels que vous lui transmettez par son site et son formulaire de contact.",
+    "workSeo": "Réalisations : CarpoolWork, Franchir et sites clients",
+    "servicesSeo": "Sites Web, applications, IA : services en Ontario",
+    "blogSeo": "Blogue : technologie, IA et visibilité en ligne",
+    "aboutSeo": "À propos : entreprise de logiciels à Oshawa, Ontario",
+    "contactSeo": "Contact : développement Web et logiciel à Oshawa",
+    "solutionsSeo": "Solutions : PME, organismes francophones, employeurs",
+    "privacySeo": "Confidentialité"
   },
   "nav": {
     "home": "Accueil",

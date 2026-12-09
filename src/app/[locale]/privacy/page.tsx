@@ -1,10 +1,11 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import { useTranslations } from 'next-intl';
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server';
 
 export async function generateMetadata({ params: { locale } }: { params: { locale: string } }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'meta' });
-  return { title: t('privacy'), alternates: { canonical: `/${locale}/privacy`, languages: { en: '/en/privacy', fr: '/fr/privacy' } } };
+  return pageMeta({ locale, path: '/privacy', title: t('privacySeo'), description: t('privacyDesc') });
 }
 
 export default function PrivacyPage({ params: { locale } }: { params: { locale: string } }) {
