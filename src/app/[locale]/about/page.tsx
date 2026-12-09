@@ -3,6 +3,9 @@ import { useTranslations } from 'next-intl';
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server';
 import Reveal from '@/components/Reveal';
 import { site } from '@/content/site';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumbLd } from '@/content/structured';
+import type { Locale } from '@/i18n';
 
 export async function generateMetadata({ params: { locale } }: { params: { locale: string } }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'meta' });
@@ -15,6 +18,7 @@ export default function AboutPage({ params: { locale } }: { params: { locale: st
   const nav = useTranslations('nav');
   return (
     <>
+      <JsonLd data={breadcrumbLd(locale as Locale, [[nav('home'), ''], [nav('about'), '/about']])} />
       <div>
         <span className="eyebrow">{nav('about')}</span>
         <h1 style={{ margin: '.6rem 0' }}>{t('titleA')}<span className="grad">{t('titleGrad')}</span>.</h1>
