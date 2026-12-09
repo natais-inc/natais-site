@@ -12,6 +12,9 @@ export type Post = {
   category: { en: string; fr: string };
   title: { en: string; fr: string };
   excerpt: { en: string; fr: string };
+  // Titre et description courts pour les moteurs de recherche.
+  seoTitle?: { en: string; fr: string };
+  seoDesc?: { en: string; fr: string };
   body?: { en: Block[]; fr: Block[] };
   sources?: { title: { en: string; fr: string }; url: string }[];
 };
@@ -21,6 +24,14 @@ export const posts: Post[] = [
     slug: 'ia-pme-canada',
     date: '2026-09-09',
     status: 'published',
+    seoTitle: {
+      fr: "IA et PME au Canada : une entreprise sur cinq l'utilise",
+      en: 'AI in Canadian small business: one in five uses it',
+    },
+    seoDesc: {
+      fr: "Statistique Canada situe l'usage de l'IA à 19,2 % des entreprises au deuxième trimestre de 2026. Quelles entreprises restent à l'écart, et pour quelles raisons.",
+      en: 'Statistics Canada puts AI use at 19.2% of businesses in the second quarter of 2026. Which businesses are staying out, and why.',
+    },
     colour: 'var(--teal)',
     gradient: 'linear-gradient(120deg,var(--teal),var(--indigo))',
     category: { en: "AI & automation", fr: "IA et automatisation" },
