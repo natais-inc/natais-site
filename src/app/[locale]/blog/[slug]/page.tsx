@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server';
@@ -16,13 +17,14 @@ export async function generateMetadata({ params }: { params: { locale: string; s
   if (!post) return {};
   const l = params.locale as Locale;
   return {
-    title: post.title[l],
-    description: post.excerpt[l],
-    alternates: {
-      canonical: `/${l}/blog/${post.slug}`,
-      languages: { en: `/en/blog/${post.slug}`, fr: `/fr/blog/${post.slug}` },
-    },
-    openGraph: { type: 'article', title: post.title[l], description: post.excerpt[l], publishedTime: post.date, images: [`/${l}/opengraph-image`] },
+    ...pageMeta({
+      locale: l,
+      path: `/blog/${post.slug}`,
+      title: post.seoTitle?.[l] ?? post.title[l],
+      description: post.seoDesc?.[l] ?? post.excerpt[l],
+      type: 'article',
+      publishedTime: post.date,
+    }),
     // Un article annoncé mais pas encore écrit ne doit pas être indexé.
     robots: post.status === 'published' ? undefined : { index: false, follow: true },
   };
