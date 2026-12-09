@@ -3,6 +3,9 @@ import { useTranslations } from 'next-intl';
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server';
 import ContactForm from '@/components/ContactForm';
 import { site } from '@/content/site';
+import JsonLd from '@/components/JsonLd';
+import { breadcrumbLd } from '@/content/structured';
+import type { Locale } from '@/i18n';
 
 export async function generateMetadata({ params: { locale } }: { params: { locale: string } }): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'meta' });
@@ -11,9 +14,11 @@ export async function generateMetadata({ params: { locale } }: { params: { local
 
 export default function ContactPage({ params: { locale } }: { params: { locale: string } }) {
   unstable_setRequestLocale(locale);
+  const nav = useTranslations('nav');
   const t = useTranslations('contact');
   return (
     <>
+      <JsonLd data={breadcrumbLd(locale as Locale, [[nav('home'), ''], [nav('contact'), '/contact']])} />
       <div>
         <span className="eyebrow">Contact</span>
         <h1 style={{ margin: '.6rem 0' }}>{t('titleA')}<span className="grad">{t('titleGrad')}</span>.</h1>
