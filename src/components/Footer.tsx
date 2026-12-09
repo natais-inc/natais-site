@@ -27,6 +27,7 @@ export default function Footer({ locale }: { locale: Locale }) {
         </div>
         <div>
           <h4>{t('explore')}</h4>
+          <Link href={`/${locale}/solutions`}>{nav('solutions')}</Link>
           <Link href={`/${locale}/services`}>{nav('services')}</Link>
           <Link href={`/${locale}/blog`}>{nav('blog')}</Link>
           <Link href={`/${locale}/about`}>{nav('about')}</Link>
