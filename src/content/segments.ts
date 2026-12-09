@@ -299,8 +299,8 @@ export const segments: Segment[] = [
           en: "Do you have references for this service?",
         },
         a: {
-          fr: "Nous n'avons pas encore livré de mandat payant pour ce service. Vous pouvez en revanche voir notre travail sur les logiciels que nous exploitons en production.",
-          en: "We have not yet delivered a paid engagement for this service. You can, however, look at our work on the software we run in production.",
+          fr: "Nous n'avons pas encore livré de mandat payant pour ce service. Vous pouvez en revanche voir notre travail sur les logiciels que nous avons mis en ligne.",
+          en: "We have not yet delivered a paid engagement for this service. You can, however, look at our work on the software we have put online.",
         },
       },
       {
@@ -601,8 +601,8 @@ export const segments: Segment[] = [
     ],
     proofTitle: { fr: "Où en est le produit", en: "Where the product stands" },
     proof: {
-      fr: "CarpoolWork est en production, en français et en anglais. Nous en sommes aux premiers sites pilotes. L'employeur paie par participant actif, après un essai de trente jours. Les détails et le formulaire de démonstration sont sur carpoolwork.ca.",
-      en: "CarpoolWork is in production, in English and French. We are at the first pilot sites. The employer pays per active participant, after a thirty-day trial. Details and the demo request form are on carpoolwork.ca.",
+      fr: "CarpoolWork est en ligne, en français et en anglais. Nous en sommes aux premiers sites pilotes. L'employeur paie par participant actif, après un essai de trente jours. Les détails et le formulaire de démonstration sont sur carpoolwork.ca.",
+      en: "CarpoolWork is online, in English and French. We are at the first pilot sites. The employer pays per active participant, after a thirty-day trial. Details and the demo request form are on carpoolwork.ca.",
     },
     proofLinks: [
       {
