@@ -114,8 +114,8 @@ export const segments: Segment[] = [
     ],
     proofTitle: { fr: "Ce que nous pouvons vous montrer", en: "What we can show you" },
     proof: {
-      fr: "NATAIS est une jeune entreprise et sa liste de mandats clients est encore courte. Nous pouvons vous montrer deux produits que nous exploitons nous-mêmes et quatre annuaires livrés à un client. Tous sont en ligne et vous pouvez les consulter.",
-      en: "NATAIS is a young company and our list of client engagements is still short. We can show you two products we run ourselves and four directories delivered for a client. All of them are online for you to look at.",
+      fr: "North American Technologies and AI Solutions Inc. (NATAIS) est une jeune entreprise et sa liste de mandats clients est encore courte. Nous pouvons vous montrer deux produits que nous exploitons nous-mêmes et quatre annuaires livrés à un client. Tous sont en ligne et vous pouvez les consulter.",
+      en: "North American Technologies and AI Solutions Inc. (NATAIS) is a young company and our list of client engagements is still short. We can show you two products we run ourselves and four directories delivered for a client. All of them are online for you to look at.",
     },
     proofLinks: [
       {
@@ -527,8 +527,8 @@ export const segments: Segment[] = [
       en: "Do your employees have trouble getting to work? Organise their carpooling.",
     },
     lede: {
-      fr: "CarpoolWork est un produit de NATAIS. L'employeur l'offre aux employés d'un même lieu de travail, qui forment des groupes de deux à quatre personnes. Le service est gratuit pour eux et aucun argent ne circule entre covoitureurs.",
-      en: "CarpoolWork is a NATAIS product. The employer offers it to the employees of one workplace, who form groups of two to four people. The service is free for them and no money changes hands between carpoolers.",
+      fr: "CarpoolWork est un produit de North American Technologies and AI Solutions Inc. (NATAIS). L'employeur l'offre aux employés d'un même lieu de travail, qui forment des groupes de deux à quatre personnes. Le service est gratuit pour eux et aucun argent ne circule entre covoitureurs.",
+      en: "CarpoolWork is a product of North American Technologies and AI Solutions Inc. (NATAIS). The employer offers it to the employees of one workplace, who form groups of two to four people. The service is free for them and no money changes hands between carpoolers.",
     },
     painsTitle: {
       fr: "Ce que vivent les employeurs à qui nous nous adressons",
