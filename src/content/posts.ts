@@ -186,5 +186,11 @@ export const posts: Post[] = [
 ];
 
 export const publishedPosts = () => posts.filter((p) => p.status === 'published');
-export const allPostsSorted = () => [...posts].sort((a, b) => (a.date < b.date ? 1 : -1));
+const byDateDesc = (a: Post, b: Post) => (a.date < b.date ? 1 : -1);
+export const publishedPostsSorted = () => publishedPosts().sort(byDateDesc);
+// Articles publiés d'abord, du plus récent au plus ancien ; les articles à paraître ensuite.
+export const allPostsSorted = () => [
+  ...publishedPostsSorted(),
+  ...posts.filter((p) => p.status !== 'published').sort(byDateDesc),
+];
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

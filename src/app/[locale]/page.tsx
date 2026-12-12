@@ -9,14 +9,14 @@ import ProductCards from '@/components/ProductCards';
 import EcoSection from '@/components/EcoSection';
 import PostCard from '@/components/PostCard';
 import SegmentGrid from '@/components/SegmentGrid';
-import { allPostsSorted } from '@/content/posts';
+import { publishedPostsSorted } from '@/content/posts';
 
 export default function HomePage({ params: { locale } }: { params: { locale: string } }) {
   unstable_setRequestLocale(locale);
   const t = useTranslations('hero');
   const h = useTranslations('home');
   const sol = useTranslations('solutions');
-  const posts = allPostsSorted().slice(0, 3);
+  const posts = publishedPostsSorted().slice(0, 3);
 
   return (
     <>

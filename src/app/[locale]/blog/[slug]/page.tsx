@@ -55,7 +55,7 @@ export default async function ArticlePage({ params }: { params: { locale: string
       <span className="kicker">{post.category[l]}</span>
       <h1>{post.title[l]}</h1>
       <div className="byline">
-        <b>Magloire Pondi Simb</b> · {t('role')} · {formatDate(post.date, l)}
+        <b>Magloire Pondi Simb</b> · {t('role')}{post.status === 'published' ? ` · ${formatDate(post.date, l)}` : ''}
       </div>
 
       {post.body ? (
@@ -84,7 +84,7 @@ export default async function ArticlePage({ params }: { params: { locale: string
       ) : (
         <>
           <p className="lede">{post.excerpt[l]}</p>
-          <div className="warn">{t('notWritten')} {t('scheduledFor')} {formatDate(post.date, l)}.</div>
+          <div className="warn">{t('notWritten')}</div>
         </>
       )}
 
