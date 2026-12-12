@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
+import founderPhoto from './fondateur-magloire-pondi-simb.jpg';
 import { pageMeta } from '@/lib/seo';
 import { useTranslations } from 'next-intl';
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server';
@@ -26,7 +28,16 @@ export default function AboutPage({ params: { locale } }: { params: { locale: st
       </div>
 
       <div className="split" style={{ gridTemplateColumns: 'minmax(0,270px) minmax(0,1fr)' }}>
-        <div className="portrait">{t('photo')}</div>
+        <div className="portrait" style={{ padding: 0, overflow: 'hidden', background: '#fff' }}>
+          <Image
+            src={founderPhoto}
+            alt={t('founderRole')}
+            sizes="(max-width: 720px) 100vw, 270px"
+            placeholder="blur"
+            priority
+            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+          />
+        </div>
         <div>
           <h2>{t('founderRole')}</h2>
           <p style={{ marginTop: '.9rem' }}>{t('bio1')}</p>
