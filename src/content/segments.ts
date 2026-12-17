@@ -5,7 +5,8 @@
 export type L10n = { fr: string; en: string };
 
 export type Segment = {
-  id: "sme" | "automation" | "francophone" | "employers";
+  id: "sme" | "automation" | "francophone" | "employers" | "durham";
+  local?: boolean; // page locale : absente de la grille « par clientèle »
   slug: L10n;
   colour: string;
   nav: L10n;
@@ -20,7 +21,8 @@ export type Segment = {
   offers: { t: L10n; d: L10n }[];
   proofTitle: L10n;
   proof: L10n;
-  proofLinks: { label: L10n; href: string; external?: boolean }[];
+  // href : une adresse commune aux deux langues, ou une adresse par langue.
+  proofLinks: { label: L10n; href: string | L10n; external?: boolean }[];
   faq: { q: L10n; a: L10n }[];
   ctaTitle: L10n;
   ctaLede: L10n;
@@ -283,6 +285,10 @@ export const segments: Segment[] = [
       {
         label: { fr: "Tous nos services", en: "All our services" },
         href: "/services",
+      },
+      {
+        label: { fr: "IA et automatisation à Oshawa et Durham", en: "AI and automation in Oshawa and Durham" },
+        href: { fr: "/solutions/ia-automatisation-oshawa-durham", en: "/solutions/ai-automation-oshawa-durham" },
       },
       {
         label: {
@@ -666,6 +672,144 @@ export const segments: Segment[] = [
     serviceType: {
       fr: "Plateforme de covoiturage domicile-travail",
       en: "Commuter carpooling platform",
+    },
+  },
+  {
+    id: "durham",
+    local: true,
+    slug: { fr: "ia-automatisation-oshawa-durham", en: "ai-automation-oshawa-durham" },
+    colour: "var(--leaf)",
+    nav: { fr: "Oshawa et région de Durham", en: "Oshawa and Durham Region" },
+    metaTitle: {
+      fr: "IA et automatisation à Oshawa et dans la région de Durham",
+      en: "AI and automation in Oshawa and Durham Region",
+    },
+    metaDesc: {
+      fr: "Entreprise d'Oshawa. Nous aidons les PME et les organismes de la région de Durham à choisir, installer et utiliser l'IA et l'automatisation, en français et en anglais.",
+      en: "Based in Oshawa. We help small businesses and organizations in Durham Region choose, set up and use AI and automation, in English and in French.",
+    },
+    eyebrow: {
+      fr: "Pour les entreprises d'Oshawa et de la région de Durham",
+      en: "For businesses in Oshawa and Durham Region",
+    },
+    h1: {
+      fr: "IA et automatisation pour les entreprises d'Oshawa et de la région de Durham",
+      en: "AI and automation for businesses in Oshawa and Durham Region",
+    },
+    lede: {
+      fr: "North American Technologies and AI Solutions Inc. (NATAIS) est établie à Oshawa. Nous aidons les PME, les organismes et les employeurs de la région de Durham à savoir quoi automatiser, à installer les bons outils et à s'en servir vraiment. Nous travaillons en français comme en anglais, sur place à Oshawa, Whitby, Ajax, Pickering et Clarington, et à distance partout en Ontario.",
+      en: "North American Technologies and AI Solutions Inc. (NATAIS) is based in Oshawa. We help small businesses, organizations and employers in Durham Region work out what to automate, set up the right tools and actually use them. We work in English and in French, on site in Oshawa, Whitby, Ajax, Pickering and Clarington, and remotely across Ontario.",
+    },
+    painsTitle: {
+      fr: "Ce que nous entendons dans la région",
+      en: "What we hear in the region",
+    },
+    pains: [
+      {
+        t: { fr: "Des offres pensées pour les grandes entreprises", en: "Offers built for large companies" },
+        d: {
+          fr: "Beaucoup de cabinets d'IA visent les grandes entreprises du centre-ville de Toronto. Une PME de Durham a besoin d'un projet à sa taille et à son budget.",
+          en: "Many AI firms aim at large companies in downtown Toronto. A small business in Durham needs a project that fits its size and its budget.",
+        },
+      },
+      {
+        t: { fr: "On vous vend un outil avant de regarder votre travail", en: "A tool is sold before anyone looks at your work" },
+        d: {
+          fr: "On vous dit d'adopter l'IA, mais personne n'examine vos opérations avant de vous proposer un abonnement.",
+          en: "You are told to adopt AI, but nobody reviews your operations before offering you a subscription.",
+        },
+      },
+      {
+        t: { fr: "Rien en français", en: "Nothing in French" },
+        d: {
+          fr: "Votre équipe ou une partie de votre clientèle travaille en français, et les conseils comme la formation ne sont offerts qu'en anglais.",
+          en: "Your team or some of your customers work in French, and both advice and training are offered in English only.",
+        },
+      },
+    ],
+    offerTitle: { fr: "Ce que nous faisons pour vous", en: "What we do for you" },
+    offers: [
+      {
+        t: { fr: "Diagnostic de vos opérations", en: "A review of your operations" },
+        d: {
+          fr: "Nous passons en revue les tâches qui vous prennent du temps chaque semaine et nous estimons ce qu'une automatisation vous ferait récupérer. Vous recevez la liste de ce qui vaut la peine d'être automatisé et de ce qui ne la vaut pas.",
+          en: "We go through the tasks that take up your time every week and estimate what automating them would give you back. You receive the list of what is worth automating and what is not.",
+        },
+      },
+      {
+        t: { fr: "Mise en place des outils retenus", en: "Setting up the tools you choose" },
+        d: {
+          fr: "Nous installons les automatisations et les outils d'IA retenus et nous les relions aux logiciels que vous utilisez déjà : courriel, tableurs, facturation, site Web.",
+          en: "We set up the automations and AI tools you chose and connect them to the software you already use: email, spreadsheets, invoicing, website.",
+        },
+      },
+      {
+        t: { fr: "Formation en français ou en anglais", en: "Training in English or in French" },
+        d: {
+          fr: "Nous formons vos équipes dans la langue de leur choix et nous restons disponibles jusqu'à ce que tout fonctionne sans nous.",
+          en: "We train your team in the language they prefer and stay available until everything runs without us.",
+        },
+      },
+    ],
+    proofTitle: { fr: "Qui nous sommes, sans enjoliver", en: "Who we are, plainly" },
+    proof: {
+      fr: "NATAIS est une jeune entreprise d'Oshawa. Nous n'avons pas encore livré de mandat d'accompagnement payant en automatisation, et les premiers sont tarifés en conséquence. Ce que vous pouvez vérifier dès aujourd'hui, ce sont les logiciels que nous avons conçus et mis en ligne.",
+      en: "NATAIS is a young Oshawa company. We have not yet delivered a paid automation advisory engagement, and the first ones are priced accordingly. What you can check today is the software we have designed and put online.",
+    },
+    proofLinks: [
+      { label: { fr: "Voir nos réalisations", en: "See our work" }, href: "/work" },
+      { label: { fr: "Tous nos services", en: "All our services" }, href: "/services" },
+      {
+        label: { fr: "Lire : l’IA dans les PME canadiennes", en: "Read: AI in Canadian small business" },
+        href: "/blog/ia-pme-canada",
+      },
+    ],
+    faq: [
+      {
+        q: { fr: "Travaillez-vous seulement dans la région de Durham ?", en: "Do you only work in Durham Region?" },
+        a: {
+          fr: "Non. Nous travaillons à distance partout en Ontario. Les rencontres en personne se font dans la région de Durham et dans le Grand Toronto.",
+          en: "No. We work remotely across Ontario. In-person meetings take place in Durham Region and the Greater Toronto Area.",
+        },
+      },
+      {
+        q: { fr: "Offrez-vous le service en français ?", en: "Do you offer the service in French?" },
+        a: {
+          fr: "Oui. Les rencontres, les documents et la formation sont offerts en français ou en anglais, selon votre choix.",
+          en: "Yes. Meetings, documents and training are offered in English or in French, whichever you choose.",
+        },
+      },
+      {
+        q: { fr: "Combien coûte un diagnostic ?", en: "How much does a review cost?" },
+        a: {
+          fr: "Le prix dépend de la taille de vos opérations. Vous recevez une proposition écrite, avec le prix, avant que le travail commence.",
+          en: "The price depends on the size of your operations. You receive a written proposal, with the price, before any work begins.",
+        },
+      },
+      {
+        q: { fr: "Faut-il forcément de l’intelligence artificielle ?", en: "Does it have to involve artificial intelligence?" },
+        a: {
+          fr: "Non. Une bonne partie des gains vient d'automatisations simples, sans IA. Nous recommandons la solution la moins coûteuse qui règle le problème.",
+          en: "No. A good share of the gains comes from simple automations with no AI. We recommend the least expensive option that solves the problem.",
+        },
+      },
+      {
+        q: { fr: "Que deviennent les données de mes clients ?", en: "What happens to my customers’ data?" },
+        a: {
+          fr: "Avant d'installer quoi que ce soit, nous vous indiquons par écrit quels outils reçoivent vos données et où elles sont hébergées. C'est vous qui décidez ensuite.",
+          en: "Before we set anything up, we tell you in writing which tools receive your data and where it is hosted. You then decide.",
+        },
+      },
+    ],
+    ctaTitle: { fr: "Parlons de votre entreprise", en: "Let us talk about your business" },
+    ctaLede: {
+      fr: "Dites-nous quelle tâche vous prend le plus de temps. Nous vous dirons si cela vaut la peine de l'automatiser.",
+      en: "Tell us which task takes up the most of your time. We will tell you whether it is worth automating.",
+    },
+    ctaButton: { fr: "Demander un diagnostic", en: "Request a review" },
+    serviceType: {
+      fr: "Conseil en automatisation et en intelligence artificielle",
+      en: "Automation and artificial intelligence consulting",
     },
   },
 ];
