@@ -8,7 +8,7 @@ export default function SegmentGrid() {
   const l = useLocale() as Locale;
   return (
     <div className="seglist four">
-      {segments.map((s) => (
+      {segments.filter((s) => !s.local).map((s) => (
         <Link key={s.id} className="segcard" href={`/${l}/solutions/${s.slug[l]}`} style={{ ['--c' as any]: s.colour }}>
           <span className="k">{s.eyebrow[l]}</span>
           <span className="t">{s.h1[l]}</span>
