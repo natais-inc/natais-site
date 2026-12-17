@@ -36,7 +36,7 @@ export default async function SegmentPage({ params }: { params: { locale: string
   const t = await getTranslations({ locale: l, namespace: 'solutions' });
   const nav = await getTranslations({ locale: l, namespace: 'nav' });
   const url = `${site.url}/${l}/solutions/${seg.slug[l]}`;
-  const cta = seg.ctaHref ? seg.ctaHref[l] : `/${l}/contact?sujet=${seg.id === 'automation' ? 'diagnostic' : 'site'}`;
+  const cta = seg.ctaHref ? seg.ctaHref[l] : `/${l}/contact?sujet=${seg.id === 'automation' || seg.id === 'durham' ? 'diagnostic' : 'site'}`;
   const external = Boolean(seg.ctaHref);
 
   const ld = [
@@ -147,15 +147,18 @@ export default async function SegmentPage({ params }: { params: { locale: string
           <h2>{seg.proofTitle[l]}</h2>
           <p>{seg.proof[l]}</p>
           <ul>
-            {seg.proofLinks.map((k) => (
-              <li key={k.href}>
-                {k.external ? (
-                  <a className="cardlink" href={k.href} target="_blank" rel="noopener noreferrer">{k.label[l]} →</a>
-                ) : (
-                  <Link className="cardlink" href={`/${l}${k.href}`}>{k.label[l]} →</Link>
-                )}
-              </li>
-            ))}
+            {seg.proofLinks.map((k) => {
+              const href = typeof k.href === 'string' ? k.href : k.href[l];
+              return (
+                <li key={href}>
+                  {k.external ? (
+                    <a className="cardlink" href={href} target="_blank" rel="noopener noreferrer">{k.label[l]} →</a>
+                  ) : (
+                    <Link className="cardlink" href={`/${l}${href}`}>{k.label[l]} →</Link>
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </section>
       </Reveal>
