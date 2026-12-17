@@ -8,6 +8,7 @@ const solutionSlugs = [
   { fr: 'automatisation-ia-entreprises', en: 'business-automation-ai' },
   { fr: 'organismes-francophones-ontario', en: 'francophone-organizations-ontario' },
   { fr: 'covoiturage-employeurs', en: 'employer-carpooling' },
+  { fr: 'ia-automatisation-oshawa-durham', en: 'ai-automation-oshawa-durham' },
 ];
 
 /** @type {import('next').NextConfig} */
